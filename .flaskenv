@@ -1,0 +1,2 @@
+FLASK_APP=capsule.py
+FLASK_DEBUG=1
