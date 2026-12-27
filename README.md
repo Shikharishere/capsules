@@ -9,7 +9,7 @@ This was the first REST API I ever built and my introduction to ORMs (via SQLAlc
 ## Stack
 - **Framework:** Flask
 - **ORM:** SQLAlchemy
-- ""Database:** Azure Database for PostgreSQL
+- **Database:** Azure Database for PostgreSQL
 - **Storage:** Azure Blob Storage
 - **Hosting (originally):** Azure App Service
 
